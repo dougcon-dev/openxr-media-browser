@@ -1,0 +1,24 @@
+# Local editor and workspace settings
+.vs/
+.idea/
+.obsidian/
+*.suo
+*.user
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+
+# Build and test output
+/build/
+/out/
+**/bin/
+**/obj/
+TestResults/
